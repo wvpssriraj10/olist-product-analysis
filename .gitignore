@@ -1,5 +1,4 @@
-# Ignore all massive data files to avoid hitting GitHub limits
-*.csv
+# Ignore massive zip files
 *.zip
 
 # Ignore python cache and environment files
